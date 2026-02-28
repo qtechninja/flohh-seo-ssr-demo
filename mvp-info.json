@@ -1,0 +1,19 @@
+{
+  "name": "FLOHH SEO & SSR Demo",
+  "slug": "flohh-seo-ssr-demo",
+  "created_at": "2026-02-28T15:47:00.755Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://flohh-seo-ssr-demo-web.onrender.com",
+    "backend_prod": "https://flohh-seo-ssr-demo-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
